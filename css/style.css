@@ -62,7 +62,7 @@ header {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     align-items: center;
-    margin-bottom: 30px;
+    margin-bottom: 2vh;
 }
 
 header h1 {
@@ -94,8 +94,8 @@ header h1 {
 main {
     display: grid;
     grid-template-columns: 1fr 1.5fr 1fr;
-    gap: 40px;
-    margin-bottom: 30px;
+    gap: 20px;
+    margin-bottom: 2vh;
 }
 .left-panel {
     display: flex;
@@ -129,20 +129,24 @@ main {
     flex-direction: column;
     align-items: center;
     gap: 8px;
+    width: 100%;
+    min-width: 0;
 }
 
 .game-board > div {
     display: grid;
-    grid-template-columns: repeat(5, 9vh);
+    grid-template-columns: repeat(5, 1fr);
     gap: 6px;
+    width: 50vh;
+    max-width: 100%;
 }
 
 .game-board > div > div {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 9vh;
-    height: 9vh;
+    width: 100%;
+    aspect-ratio: 1 / 1;
     background-color: var(--tile);
     border: 2px solid var(--border);
     border-radius: 12px;
@@ -154,7 +158,7 @@ main {
     justify-content: center;
     align-items: center;
     width: 100%;
-    height: 48vh;
+    height: 40vh;
     background-color: var(--tile);
     border: 2px solid var(--border);
     border-radius: 25px;
@@ -241,4 +245,55 @@ footer a:hover {
 }
 #timer {
     margin: 0;
+}
+
+
+/* For Smaller screens and mobile */
+@media (max-width: 1050px) {
+    header {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .help-container,
+    .settings {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .left-panel {
+        align-items: center;
+        gap: 15px;
+    }
+
+    .right-panel {
+        width: 100%;
+        height: 300px;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .game-container {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .game-board > div > div {
+        font-size: 20px;
+    }
+
+    .keyboard-row button {
+        font-size: 11px;
+        padding: 2px;
+        min-height: 44px;
+        height: auto;
+    }
 }

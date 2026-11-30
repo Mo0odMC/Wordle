@@ -13,6 +13,7 @@ const message = document.querySelector("#message");
 const hideVideo = document.querySelector("#hide-video");
 const timerEL = document.querySelector("#timer");
 const dark = document.querySelector("#dark");
+const rightPanel = document.querySelector(".right-panel");
 
 //-----------------------------Constants-------------------------------------
 const alphabet = "abcdefghijklmnopqrstuvwxyz";
@@ -216,11 +217,11 @@ function toggleAudio() {
 }
 //hide video
 function toggleVideo() {
-  if (player.style.visibility === "hidden") {
-    player.style.visibility = "visible";
+  if (rightPanel.style.display === "none") {
+    rightPanel.style.display = "flex";
     hideVideo.textContent = "Hide Video";
   } else {
-    player.style.visibility = "hidden";
+    rightPanel.style.display = "none";
     hideVideo.textContent = "Show Video";
   }
 }
