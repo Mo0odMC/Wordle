@@ -52,7 +52,7 @@ End: [24-Nov-2026]
 
 ## Future plans
 
-- Remove the box when the video is removed
+- Remove the box when the video is removed (done 30/11/2026)
 - Add dopamine effect to your wins
 - Add a leaderboard
 
