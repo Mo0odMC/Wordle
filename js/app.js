@@ -14,6 +14,8 @@ const hideVideo = document.querySelector("#hide-video");
 const timerEL = document.querySelector("#timer");
 const dark = document.querySelector("#dark");
 const rightPanel = document.querySelector(".right-panel");
+const menu = document.querySelector("#menu");
+const menuPanel = document.querySelector("#menu-panel");
 
 //-----------------------------Constants-------------------------------------
 const alphabet = "abcdefghijklmnopqrstuvwxyz";
@@ -192,10 +194,10 @@ function checkWinner() {
 }
 // Show or hide instructions
 function toggleHelp() {
-  if (instructions.style.visibility === "hidden") {
-    instructions.style.visibility = "visible";
+  if (instructions.style.display === "none") {
+    instructions.style.display = "block";
   } else {
-    instructions.style.visibility = "hidden";
+    instructions.style.display = "none";
   }
 }
 function changeVideo() {
@@ -234,6 +236,9 @@ function toggleTheme() {
     dark.textContent = "Dark Mode";
   }
 }
+function toggleMenu() {
+  menuPanel.classList.toggle("open");
+}
 //---------------------Event listeners---------------------
 
 reset.addEventListener("click", start);
@@ -264,6 +269,8 @@ music.addEventListener("pause", () => {
 
 setInterval(updateTimer, 1000);
 dark.addEventListener("click", toggleTheme);
+
+menu.addEventListener("click", toggleMenu);
 
 //------------------Load JSON---------------------------
 

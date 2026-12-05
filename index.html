@@ -12,23 +12,29 @@
     <div class="game-container">
       <header>
         <div class="help-container">
-          <button id="help">Help</button>
-          <button id="dark">Dark Mode</button>
           <p id="timer"></p>
         </div>
+
         <div class="title">
           <h1>Guess the Word</h1>
           <p id="message">Guess the five-letter word!</p>
         </div>
+
         <div class="settings">
-          <button id="hide-video">Hide Video</button>
-          <button id="video">Change video</button>
-          <button id="audio">Toggle audio</button>
+          <button id="menu">☰ Menu</button>
+
+          <div id="menu-panel">
+            <button id="help">Help</button>
+            <button id="dark">Dark Mode</button>
+            <button id="hide-video">Hide Video</button>
+            <button id="video">Change Video</button>
+            <button id="audio">Toggle Audio</button>
+          </div>
         </div>
       </header>
       <main>
         <aside class="left-panel">
-          <section class="instructions">
+          <section class="instructions" style="display: none">
             <h2>Instructions</h2>
             <p>
               Type any 5 letter words to guess the word. if the box is yellow
@@ -36,7 +42,7 @@
               letter is correct in the right place.
             </p>
           </section>
-          <button id="reset">reset</button>
+          <button id="reset">Reset Game</button>
         </aside>
         <section class="game-board">
           <div class="row">

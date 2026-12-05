@@ -90,6 +90,7 @@ header h1 {
     display: flex;
     justify-content: flex-end;
     gap: 10px;
+    position: relative
 }
 main {
     display: grid;
@@ -121,7 +122,7 @@ main {
 
 #reset {
     width: 150px;
-    margin-top: 20px;
+    margin-top: auto;
 }
 /* gameboard */
 .game-board {
@@ -247,6 +248,32 @@ footer a:hover {
     margin: 0;
 }
 
+#menu-panel {
+    display: none;
+    flex-direction: column;
+    gap: 8px;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    padding: 15px;
+    background-color: var(--tile);
+    border: 2px solid var(--border);
+    border-radius: 12px;
+    width: 180px;
+    z-index: 10;
+}
+
+#menu-panel.open {
+    display: flex;
+}
+
+#menu-panel button {
+    width: 100%;
+}
+
+#menu-panel #reset {
+    margin-top: 0;
+}
 
 /* For Smaller screens and mobile */
 @media (max-width: 1050px) {
@@ -268,12 +295,16 @@ footer a:hover {
     .left-panel {
         align-items: center;
         gap: 15px;
+        justify-content: flex-start;
     }
 
     .right-panel {
         width: 100%;
         height: 300px;
     }
+    #reset {
+    margin-top: 0;
+}
 }
 
 
@@ -297,3 +328,4 @@ footer a:hover {
         height: auto;
     }
 }
+
